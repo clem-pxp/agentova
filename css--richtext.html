@@ -1,0 +1,242 @@
+<style>
+  /* ----------------------- START RICH TEXT SETUP ----------------------- */
+  .rich-text {
+    --h1: 2.25em;
+    --h2: 2em;
+    --h3: 1.5em;
+    --h4: 1.25em;
+    --h5: 1.125em;
+    --h6: 1.075em;
+    --p: 1em;
+    --fade-color: inherit;
+  }
+  /* ----- Headings ----- */
+  .rich-text h1,
+  .rich-text h2,
+  .rich-text h3,
+  .rich-text h4,
+  .rich-text h5,
+  .rich-text h6 {
+    margin-top: 1.125em;
+    margin-bottom: 0.5625em;
+    text-wrap: balance;
+    color: var(--_theme---text);
+  }
+  .rich-text h1 {
+    font-size: var(--h1);
+  }
+  .rich-text h2 {
+    font-size: var(--h2);
+  }
+  .rich-text h3 {
+    font-size: var(--h3);
+  }
+  .rich-text h4 {
+    font-size: var(--h4);
+  }
+  .rich-text h5 {
+    font-size: var(--h5);
+  }
+
+  /* ----- Paragraph ----- */
+  .rich-text p {
+    margin-bottom: 0.9em;
+    text-wrap: pretty;
+    font-size: var(--p);
+  }
+  .rich-text strong {
+    font-weight: 600;
+  }
+
+  /* ----- Links ----- */
+  .rich-text a {
+    display: inline;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    color: var(--brand--orange);
+    font-style: normal;
+    &::after {
+      content: "";
+      position: relative;
+      display: inline-block;
+      background-color: currentcolor;
+      mask: url("data:image/svg+xml,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M7%202.59082C4.43989%203.06109%202.5%205.30394%202.5%208C2.5%2011.0376%204.96243%2013.5%208%2013.5C10.6961%2013.5%2012.9389%2011.5601%2013.4092%209H14.9287C14.4435%2012.3923%2011.5265%2015%208%2015C4.13401%2015%201%2011.866%201%208C1%204.47355%203.60773%201.55654%207%201.07129V2.59082ZM15%207H13.5V3.56055L8.53027%208.53027L7.46973%207.46973L12.4395%202.5H9V1H15V7Z%22%20fill%3D%22black%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E");
+      -webkit-mask: url("data:image/svg+xml,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M7%202.59082C4.43989%203.06109%202.5%205.30394%202.5%208C2.5%2011.0376%204.96243%2013.5%208%2013.5C10.6961%2013.5%2012.9389%2011.5601%2013.4092%209H14.9287C14.4435%2012.3923%2011.5265%2015%208%2015C4.13401%2015%201%2011.866%201%208C1%204.47355%203.60773%201.55654%207%201.07129V2.59082ZM15%207H13.5V3.56055L8.53027%208.53027L7.46973%207.46973L12.4395%202.5H9V1H15V7Z%22%20fill%3D%22black%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E");
+      mask-size: contain;
+      -webkit-mask-size: contain;
+      mask-repeat: no-repeat;
+      -webkit-mask-repeat: no-repeat;
+      margin-left: 0.125em;
+      width: 0.75em;
+      height: 0.75em;
+      top: 0.025em;
+      right: 0em;
+      opacity: 1;
+      transition: all 0.3 var(--smooth-ease);
+    }
+  }
+  /* ----- List ----- */
+  .rich-text ul,
+  .rich-text ol {
+    overflow: hidden;
+    position: relative;
+    padding-top: 0.25em;
+    padding-left: 1.25em;
+    margin-bottom: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+    & li::marker {
+      color: color-mix(in srgb, currentcolor 60%, transparent);
+    }
+  }
+
+  /* ----- Figure ----- */
+  .rich-text figure {
+    margin: 1em auto 1.25em;
+    width: 100%;
+    max-width: 100%;
+    & img {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: 0.75rem;
+    }
+  }
+  .rich-text figure > div:first-child {
+    max-width: 100%;
+    width: 100%;
+  }
+  .rich-text figcaption {
+    opacity: 0.67;
+    font-size: 0.75em;
+    text-align: center;
+    text-wrap: balance;
+    margin-top: 0.5em;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1em;
+    padding-right: 1em;
+    position: relative;
+  }
+
+  /* ----- Blockquote ----- */
+  .rich-text {
+    & blockquote {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      color: var(--_theme---text-fade);
+      font-size: var(--p);
+      padding: 0em;
+      border-left: none;
+      margin-bottom: 1em;
+      text-indent: -0.75em;
+      &::before,
+      &::after {
+        content: "";
+        position: relative;
+        display: inline-block;
+        background-color: color-mix(in srgb, currentcolor 70%, transparent);
+        mask-image: url("data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M9.09091%206.40912H7.27273C6.15021%206.40912%205.10645%206.74755%204.23917%207.32887C4.3404%207.32213%204.44251%207.31822%204.54545%207.31822C7.05584%207.31822%209.09091%209.35329%209.09091%2011.8637C9.09091%2014.374%207.05584%2016.4091%204.54545%2016.4091C2.03507%2016.4091%200%2014.374%200%2011.8637C0%207.84705%203.25611%204.59094%207.27273%204.59094H9.09091V6.40912ZM20%206.40912H18.1818C17.0593%206.40912%2016.0155%206.74755%2015.1483%207.32887C15.2495%207.32213%2015.3516%207.31822%2015.4545%207.31822C17.9649%207.31822%2020%209.35329%2020%2011.8637C20%2014.374%2017.9649%2016.4091%2015.4545%2016.4091C12.9442%2016.4091%2010.9091%2014.374%2010.9091%2011.8637C10.9091%207.84705%2014.1652%204.59094%2018.1818%204.59094H20V6.40912Z%22%20fill%3D%22black%22%2F%3E%3C%2Fsvg%3E");
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M9.09091%206.40912H7.27273C6.15021%206.40912%205.10645%206.74755%204.23917%207.32887C4.3404%207.32213%204.44251%207.31822%204.54545%207.31822C7.05584%207.31822%209.09091%209.35329%209.09091%2011.8637C9.09091%2014.374%207.05584%2016.4091%204.54545%2016.4091C2.03507%2016.4091%200%2014.374%200%2011.8637C0%207.84705%203.25611%204.59094%207.27273%204.59094H9.09091V6.40912ZM20%206.40912H18.1818C17.0593%206.40912%2016.0155%206.74755%2015.1483%207.32887C15.2495%207.32213%2015.3516%207.31822%2015.4545%207.31822C17.9649%207.31822%2020%209.35329%2020%2011.8637C20%2014.374%2017.9649%2016.4091%2015.4545%2016.4091C12.9442%2016.4091%2010.9091%2014.374%2010.9091%2011.8637C10.9091%207.84705%2014.1652%204.59094%2018.1818%204.59094H20V6.40912Z%22%20fill%3D%22black%22%2F%3E%3C%2Fsvg%3E");
+        mask-size: cover;
+        -webkit-mask-size: cover;
+        mask-position: center;
+        mask-repeat: no-repeat;
+        -webkit-mask-repeat: no-repeat;
+        margin-left: 0em;
+        margin-right: 0.25em;
+        width: 0.75em;
+        height: 0.75em;
+        top: 0.1em;
+        right: 0em;
+      }
+      &::after {
+        margin-left: 0.25em;
+        margin-right: 0em;
+        mask-image: url("data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M10.9091%2014.5909H12.7273C13.8498%2014.5909%2014.8935%2014.2525%2015.7608%2013.6712C15.6596%2013.6779%2015.5575%2013.6819%2015.4545%2013.6819C12.9442%2013.6819%2010.9091%2011.6468%2010.9091%209.1364C10.9091%206.62603%2012.9442%204.59094%2015.4545%204.59094C17.9649%204.59094%2020%206.62603%2020%209.1364C20%2013.153%2016.7439%2016.4091%2012.7273%2016.4091L10.9091%2016.4091V14.5909ZM4.76851e-07%2014.5909H1.81818C2.94073%2014.5909%203.98446%2014.2525%204.85173%2013.6712C4.75055%2013.6779%204.64836%2013.6819%204.54545%2013.6819C2.03509%2013.6819%202.19465e-07%2011.6468%200%209.1364C-2.19463e-07%206.62603%202.03509%204.59094%204.54545%204.59094C7.05582%204.59094%209.09091%206.62603%209.09091%209.1364C9.09091%2013.153%205.83482%2016.4091%201.81818%2016.4091L6.35802e-07%2016.4091L4.76851e-07%2014.5909Z%22%20fill%3D%22black%22%2F%3E%3C%2Fsvg%3E");
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M10.9091%2014.5909H12.7273C13.8498%2014.5909%2014.8935%2014.2525%2015.7608%2013.6712C15.6596%2013.6779%2015.5575%2013.6819%2015.4545%2013.6819C12.9442%2013.6819%2010.9091%2011.6468%2010.9091%209.1364C10.9091%206.62603%2012.9442%204.59094%2015.4545%204.59094C17.9649%204.59094%2020%206.62603%2020%209.1364C20%2013.153%2016.7439%2016.4091%2012.7273%2016.4091L10.9091%2016.4091V14.5909ZM4.76851e-07%2014.5909H1.81818C2.94073%2014.5909%203.98446%2014.2525%204.85173%2013.6712C4.75055%2013.6779%204.64836%2013.6819%204.54545%2013.6819C2.03509%2013.6819%202.19465e-07%2011.6468%200%209.1364C-2.19463e-07%206.62603%202.03509%204.59094%204.54545%204.59094C7.05582%204.59094%209.09091%206.62603%209.09091%209.1364C9.09091%2013.153%205.83482%2016.4091%201.81818%2016.4091L6.35802e-07%2016.4091L4.76851e-07%2014.5909Z%22%20fill%3D%22black%22%2F%3E%3C%2Fsvg%3E");
+      }
+    }
+  }
+  @media screen and (max-width: 479px) {
+    .rich-text {
+      & blockquote {
+        text-indent: -0.5em;
+        &::before,
+        &::after {
+          width: 0.5em;
+          height: 0.5em;
+          margin-bottom: 0.35em;
+        }
+      }
+    }
+  }
+  /* ----- First and last child ----- */
+  .rich-text > *:first-child,
+  .rich-text > div:first-child h2:first-child {
+    margin-top: 0em !important;
+  }
+  .rich-text > *:last-child {
+    margin-bottom: 0em !important;
+  }
+  /* ----------------------- END RICH TEXT SETUP ----------------------- */
+
+  /* ----------------------- START RICH TEXT CONTENT ----------------------- */
+  /* ----- Start Blog Template ----- */
+  .rich-text.cc-blog {
+    --p: clamp(16px, 1.125em, 20px);
+  }
+  /* ----- Table of contents ----- */
+  .toc_link {
+    transition: transform var(--duration-s) var(--elastic-ease);
+    will-change: transform;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: color-mix(in srgb, currentcolor 8%, transparent);
+      border: 1px solid color-mix(in srgb, currentcolor 8%, transparent);
+      border-radius: inherit;
+      transition: transform var(--animation-xs), opacity var(--animation-xs);
+      will-change: transform;
+      transform: scale(0.5);
+      transform-origin: left center;
+      opacity: 0;
+    }
+
+    &:hover {
+      &::after {
+        transform: scale(1);
+        opacity: 0.5;
+      }
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+
+    &.w--current {
+      &::after {
+        transform: scale(1);
+        opacity: 0.5;
+      }
+    }
+  }
+
+  .blog_toc_wrap::-webkit-scrollbar {
+    width: 0.3rem !important;
+    display: block !important;
+  }
+
+  .blog_toc_wrap::-webkit-scrollbar-track {
+    background: color-mix(in srgb, currentcolor 4%, transparent) !important;
+    border-radius: 1em !important;
+  }
+
+  .blog_toc_wrap::-webkit-scrollbar-thumb {
+    background: currentcolor !important;
+    border-radius: 1em !important;
+  }
+  /* ----------------------- END RICH TEXT CONTENT ----------------------- */
+</style>

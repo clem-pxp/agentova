@@ -1,0 +1,163 @@
+<style>
+  /* ----------------------- BODY ----------------------- */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  *,
+  *:after,
+  *:before {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: none;
+    background-color: var(--_theme---background);
+    min-height: 100vh;
+  }
+  html,
+  body {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    -moz-osx-font-smoothing: grayscale;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  svg {
+    max-width: none;
+    height: auto;
+    box-sizing: border-box;
+    vertical-align: middle;
+  }
+  html,
+  body {
+    width: 100%;
+    height: auto !important;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* ----------------------- LENIS ----------------------- */
+  html.lenis {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  .lenis.lenis-scrolling iframe {
+    pointer-events: none;
+  }
+  /* ----------------------- SELECTION ----------------------- */
+  ::selection {
+    background-color: var(--brand--blue);
+    color: var(--neutral--white);
+    text-shadow: none;
+  }
+  ::-moz-selection {
+    background-color: var(--brand--blue);
+    color: var(--neutral--white);
+    text-shadow: none;
+  }
+
+  /* ----------------------- SCROLLBAR ----------------------- */
+  body ::-webkit-scrollbar {
+    display: none;
+  }
+  body {
+    -ms-overflow-style: none;
+  }
+  html {
+    scrollbar-width: none;
+  }
+
+  /* ----------------------- GENERAL ----------------------- */
+  *[tabindex]:focus-visible,
+  input[type='file']:focus-visible {
+    outline: 0.125rem solid #4d65ff;
+    outline-offset: 0.125rem;
+  }
+  .w-tabs::before,
+  .w-tabs::after {
+    display: none;
+  }
+  .w-dropdown {
+    z-index: 1;
+  }
+  a,
+  button {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  /* ----------------------- HIDE ----------------------- */
+  .hide {
+    display: none !important;
+  }
+  @media screen and (min-width: 992px) {
+    .hide-dd {
+      display: none !important;
+    }
+  }
+  @media screen and (max-width: 991px) {
+    .hide-td {
+      display: none !important;
+    }
+    .td-block {
+      display: block !important;
+    }
+  }
+  @media screen and (max-width: 767px) {
+    .hide-ld {
+      display: none !important;
+    }
+    .ld-block {
+      display: block !important;
+    }
+  }
+  @media screen and (max-width: 479px) {
+    .hide-md {
+      display: none !important;
+    }
+    .md-block {
+      display: block !important;
+    }
+  }
+
+  /* ----------------------- TEXT CLAMP ----------------------- */
+  .u-text-clamp-1 {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+  }
+  .u-text-clamp-2 {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .u-text-clamp-3 {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+  /* ----------------------- Utility ----------------------- */
+  .text-center {
+    text-align: center;
+  }
+</style>

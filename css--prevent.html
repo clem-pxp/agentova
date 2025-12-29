@@ -1,0 +1,33 @@
+<style>
+  /* ----------------------- START GENERAL PREVENT ----------------------- */
+  /* ----- Custom Code ----- */
+  .custom--code * {
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    margin: 0px !important;
+    padding: 0px !important;
+    visibility: hidden;
+  }
+  /* ----- Change state in Designer ----- */
+  .wf-design-mode {
+    & [data-w-prevent]{
+      visibility: visible !important;
+      opacity: 1 !important;
+      pointer-events: auto !important;
+      transform: none !important;
+    }
+    & [data-w-hide]{
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+    }
+  }
+  /* ----- Prevent FOUCS ----- */
+  html:not(.wf-design-mode) {
+    & .your---element{
+      opacity: 0;
+    }
+  }
+  /* ----------------------- END GENERAL PREVENT ----------------------- */
+</style>

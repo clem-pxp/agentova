@@ -1,0 +1,64 @@
+<style>
+  /* ----------------------- START FORM ----------------------- */
+  /* ----- Styles ----- */
+  /* General */
+  .form-input {
+    transition: outline-color var(--animation-xs);
+    &::placeholder {
+      color: color-mix(in srgb, currentColor 50%, transparent);
+    }
+    &:focus {
+      outline-color: color-mix(in srgb, currentColor 50%, transparent);
+    }
+  }
+  /* Radio Styles */
+  .radio_input__item {
+    transition: transform var(--duration-s) var(--elastic-ease);
+    & .radio_input__label {
+      transition: color var(--duration-s) var(--smooth-ease);
+    }
+    .radio_input__bg {
+      transition: background-color var(--duration-s) var(--smooth-ease);
+    }
+    &:has(input:active) {
+      transform: scale(0.92);
+    }
+    &:has(input:checked) {
+      & .radio_input__label {
+        color: var(--neutral--dark);
+      }
+      .radio_input__bg {
+        background-color: var(--neutral--white);
+      }
+    }
+  }
+  /* Checkbox Styles */
+  .checkbox_input__item {
+    & .checkbox_input__svg {
+      transition: opacity var(--animation-xs), transform var(--animation-xs);
+      transform: scale(0.5);
+      opacity: 0;
+    }
+    &:has(input:checked) {
+      & .checkbox_input__svg {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+  }
+  /* ----- Error Styles ----- */
+  .form-input.has-error {
+    outline-color: var(--system--red);
+  }
+  .checkbox_input__item:has(input.has-error) {
+    & .checkbox_input__custom{
+      outline-color: var(--system--red);
+    }
+  }
+  .radio_input__item:has(input.has-error) {
+    & .radio_input__bg{
+      outline-color: var(--system--red);
+    }
+  }
+  /* ----------------------- END FORM ----------------------- */
+</style>

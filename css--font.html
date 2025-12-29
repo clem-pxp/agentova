@@ -1,0 +1,150 @@
+<style>
+  /* ----------------------- START SCALING FONT SYSTEM ----------------------- */
+  /* ----- Desktop ----- */
+  :root {
+    --size-unit: 16; /* body font-size in design - no px */
+    --size-container-ideal: 1440; /* screen-size in design - no px */
+    --size-container-min: 1080px;
+    --size-container-max: 1440px;
+    --size-container: clamp(var(--size-container-min), 100vw, var(--size-container-max));
+    --size-font: calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)));
+    --max-width: 75em;
+  }
+  /* ----- Tablet ----- */
+  @media screen and (max-width: 991px) {
+    :root {
+      --size-container-ideal: 834; /* screen-size in design - no px */
+      --size-container-min: 768px;
+      --size-container-max: 991px;
+    }
+  }
+  /* ----- Mobile Landscape ----- */
+  @media screen and (max-width: 767px) {
+    :root {
+      --size-container-ideal: 550; /* screen-size in design - no px */
+      --size-container-min: 480px;
+      --size-container-max: 767px;
+    }
+  }
+  /* ----- Mobile Portrait ----- */
+  @media screen and (max-width: 479px) {
+    :root {
+      --size-container-ideal: 390; /* screen-size in design - no px */
+      --size-container-min: 320px;
+      --size-container-max: 479px;
+    }
+  }
+  /* ----- Apply to body ----- */
+  html, body {
+    font-size: var(--size-font);
+  }
+  /* ----------------------- END SCALING FONT SYSTEM ----------------------- */
+
+  /* ----------------------- START APPLICATION FONT SIZES -----------------------  */
+  /* ----- Headings ----- */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p {
+    margin: 0;
+  }
+  h1,
+  .h1 {
+    font-size: var(--_responsive---font-size--h1);
+    letter-spacing: var(--_typography---h1--letter-spacing);
+    font-family: var(--_typography---h1--font);
+    line-height: var(--_typography---h1--line-height);
+    font-weight: var(--_typography---h1--font-weight);
+  }
+  h2,
+  .h2 {
+    font-size: var(--_responsive---font-size--h2);
+    letter-spacing: var(--_typography---h2--letter-spacing);
+    font-family: var(--_typography---h2--font);
+    line-height: var(--_typography---h2--line-height);
+    font-weight: var(--_typography---h2--font-weight);
+  }
+  h3,
+  .h3 {
+    font-size: var(--_responsive---font-size--h3);
+    letter-spacing: var(--_typography---h3--letter-spacing);
+    font-family: var(--_typography---h3--font);
+    line-height: var(--_typography---h3--line-height);
+    font-weight: var(--_typography---h3--font-weight);
+  }
+  h4,
+  .h4 {
+    font-size: var(--_responsive---font-size--h4);
+    letter-spacing: var(--_typography---h4--letter-spacing);
+    font-family: var(--_typography---h4--font);
+    line-height: var(--_typography---h4--line-height);
+    font-weight: var(--_typography---h4--font-weight);
+  }
+  h5,
+  .h5 {
+    font-size: var(--_responsive---font-size--h5);
+    letter-spacing: var(--_typography---h5--letter-spacing);
+    font-family: var(--_typography---h5--font);
+    line-height: var(--_typography---h5--line-height);
+    font-weight: var(--_typography---h5--font-weight);
+  }
+  h6,
+  .h6 {
+    font-size: var(--_responsive---font-size--h6);
+    letter-spacing: var(--_typography---h6--letter-spacing);
+    font-family: var(--_typography---h6--font);
+    line-height: var(--_typography---h6--line-height);
+    font-weight: var(--_typography---h6--font-weight);
+  }
+
+
+  /* ----- Font family ----- */
+  .font-primary{
+    font-family: var(--_typography---font--primary);
+  }
+  .font-secondary{
+    font-family: var(--_typography---font--secondary);
+  }
+
+  /* ----- Body font sizes ----- */
+  @media (max-width: 767px) {
+    .text-xxl.sm-xl {
+      font-size: var(--_responsive---font-size--text-xl) !important;
+    }
+    .text-xxl.sm-l,
+    .text-xl.sm-l {
+      font-size: var(--_responsive---font-size--text-l) !important;
+    }
+    .text-xxl.sm-m,
+    .text-xl.sm-m,
+    .text-l.sm-m {
+      font-size: var(--_responsive---font-size--text-m) !important;
+    }
+    .text-xxl.sm-s,
+    .text-xl.sm-s,
+    .text-l.sm-s,
+    .text-m.sm-s {
+      font-size: var(--_responsive---font-size--text-s) !important;
+    }
+    .text-xxl.sm-xs,
+    .text-xl.sm-xs,
+    .text-l.sm-xs,
+    .text-m.sm-xs,
+    .text-s.sm-xs {
+      font-size: var(--_responsive---font-size--text-xs) !important;
+    }
+    .text-xxl.sm-mini,
+    .text-xl.sm-mini,
+    .text-l.sm-mini,
+    .text-m.sm-mini,
+    .text-s.sm-mini,
+    .text-xs.sm-mini,
+    .text-xxs.sm-mini {
+      font-size: 0.625em !important;
+    }
+  }
+  /* ----------------------- END APPLICATION FONT SIZES -----------------------  */
+</style>
