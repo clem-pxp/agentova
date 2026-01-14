@@ -20,6 +20,7 @@ Agentova is a Webflow website project consisting of custom CSS stylesheets (embe
 
 - **css--*.html** - CSS stylesheets wrapped in `<style>` tags for Webflow embed
 - **js---custom.js** - Main JavaScript file containing all custom functionality
+- **webflow.css** - Auto-generated CSS from Webflow Designer (DO NOT MODIFY - reference only for debugging context)
 
 ### CSS Organization
 
